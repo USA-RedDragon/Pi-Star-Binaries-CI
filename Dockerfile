@@ -1,4 +1,4 @@
-FROM golang@sha256:4e7a11d248b16260caa034237b6215aeafa85cb8014fd8617b09f3456fd332ad as bazelisk-build
+FROM golang@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a as bazelisk-build
 
 RUN go install github.com/bazelbuild/bazelisk@latest
 RUN mv $(go env GOPATH)/bin/bazelisk /usr/bin/bazelisk
